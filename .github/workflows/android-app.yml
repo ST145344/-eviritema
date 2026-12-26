@@ -48,10 +48,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: chiaki-ng ve gereken alt modüller
+           - name: chiaki-ng ve gereken alt modüller
         run: |
-          git submodule update --init --depth 1 third-party/chiaki-ng
-          git -C third-party/chiaki-ng submodule update --init --depth 1 third-party/nanopb third-party/jerasure third-party/gf-complete third-party/curl
+          mkdir -p third-party
+          git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/chiaki-ng/chiaki-ng.git third-party/chiaki-ng
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
