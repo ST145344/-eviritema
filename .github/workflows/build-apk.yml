@@ -32,10 +32,12 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Fetch Chiaki source and its required submodules
+        shell: bash
         run: |
-          git submodule update --init --depth 1 third-party/chiaki-ng
-          git -C third-party/chiaki-ng submodule update --init --depth 1 \
-            third-party/nanopb third-party/jerasure third-party/gf-complete third-party/curl
+          mkdir -p third-party
+          git clone --depth 1 --recurse-submodules --shallow-submodules \
+            https://github.com/chiaki-ng/chiaki-ng.git \
+            third-party/chiaki-ng
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
