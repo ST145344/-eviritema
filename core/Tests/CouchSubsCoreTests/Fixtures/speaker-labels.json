@@ -1,0 +1,620 @@
+[
+  {
+    "name": "1735 g1209: kenardan kesik, im taşıyan okunuş bilinen ada düzeltilir",
+    "learn": [
+      "Francisco: Hey.",
+      "Satipo: Señor.",
+      "Indy: Let's go.",
+      "Nate: Right here."
+    ],
+    "steps": [
+      {
+        "line": "ancic;co: In Spanish: Son of a bitch. That's close, mami.",
+        "expect": "Francisco: In Spanish: Son of a bitch. That's close, mami."
+      }
+    ]
+  },
+  {
+    "name": "1735 g1209: hiçbir ada benzemeyen küçük harfli etiket atılır, cümle kalır",
+    "learn": [
+      "Nate: Right here, check this guy out.",
+      "Local: Now that's a physique.",
+      "Local: Aye, okay!",
+      "Francisco: Hey.",
+      "Satipo: Señor.",
+      "Indy: Go.",
+      "Judd: Yeah.",
+      "Lucia: What?",
+      "Barranca: Ah.",
+      "Raina: What?",
+      "Tyrone: Yo.",
+      "Marion: Hm."
+    ],
+    "steps": [
+      {
+        "line": "acai: Let me see that rear double bicep, son!",
+        "expect": "Let me see that rear double bicep, son!"
+      }
+    ]
+  },
+  {
+    "name": "1735 g1209: temiz ama bozuk okunan ad, sık geçen bilinen ada yakın",
+    "learn": [
+      "Nate: Right here.",
+      "Local: Now that's a physique.",
+      "Local: Aye, okay!"
+    ],
+    "steps": [
+      {
+        "line": "Cecal: Hit 'em with a most muscular, son! Ha! Yes!",
+        "expect": "Local: Hit 'em with a most muscular, son! Ha! Yes!"
+      }
+    ]
+  },
+  {
+    "name": "1735 g1209: kısa gerçek ad ve küçük harfle süren satır dokunulmaz",
+    "learn": [
+      "Nate: Right here.",
+      "Local: Now that's a physique.",
+      "Local: Aye, okay!",
+      "Indy: Go.",
+      "Indy: Now."
+    ],
+    "steps": [
+      {
+        "line": "Iao: in Oh hey, mami. What you doing?",
+        "expect": "Iao: in Oh hey, mami. What you doing?"
+      },
+      {
+        "line": "Iao: Oh hey, mami. What you doing?",
+        "expect": "Iao: Oh hey, mami. What you doing?"
+      },
+      {
+        "line": "Cal: Hey, man.",
+        "expect": "Cal: Hey, man."
+      },
+      {
+        "line": "Jay: Hey, man.",
+        "expect": "Jay: Hey, man."
+      }
+    ]
+  },
+  {
+    "name": "bilinen ad ve bilinmeyen temiz ad dokunulmaz",
+    "learn": [
+      "Lucia: Hey.",
+      "Lucia: Come on.",
+      "Jason: Yeah."
+    ],
+    "steps": [
+      {
+        "line": "Lucia: Let's go.",
+        "expect": "Lucia: Let's go."
+      },
+      {
+        "line": "Brian: You know what, forget it.",
+        "expect": "Brian: You know what, forget it."
+      },
+      {
+        "line": "Note: Press the button.",
+        "expect": "Note: Press the button."
+      }
+    ]
+  },
+  {
+    "name": "bilinen ada yakın gerçek ad ikinci cümlede kendi adıyla kalır",
+    "learn": [
+      "Lucia: Hey.",
+      "Lucia: Come on."
+    ],
+    "steps": [
+      {
+        "line": "Lucas: You made it.",
+        "expect": "Lucia: You made it."
+      },
+      {
+        "line": "Lucas: You made it!",
+        "expect": "Lucia: You made it!"
+      },
+      {
+        "line": "Lucas: Where's the money?",
+        "expect": "Lucas: Where's the money?"
+      }
+    ]
+  },
+  {
+    "name": "yalnız bir kez geçen bilinen ad temiz etiketi düzeltmez; imli etiketi düzeltir",
+    "learn": [
+      "Satipo: Señor."
+    ],
+    "steps": [
+      {
+        "line": "Sotipo: Señor, the Hovitos could be watching us.",
+        "expect": "Sotipo: Señor, the Hovitos could be watching us."
+      },
+      {
+        "line": "Sat.po: You would be crazy.",
+        "expect": "Satipo: You would be crazy."
+      }
+    ]
+  },
+  {
+    "name": "etiket değil ya da cümle değil: dokunulmaz",
+    "learn": [
+      "Francisco: Hey."
+    ],
+    "steps": [
+      {
+        "line": "10:30 Meet me there.",
+        "expect": "10:30 Meet me there."
+      },
+      {
+        "line": "https://example.com",
+        "expect": "https://example.com"
+      },
+      {
+        "line": "ancic;co:",
+        "expect": "ancic;co:"
+      },
+      {
+        "line": "ancic;co: WANTED",
+        "expect": "ancic;co: WANTED"
+      },
+      {
+        "line": "look: There it is.",
+        "expect": "look: There it is."
+      }
+    ]
+  },
+  {
+    "name": "1735 g1257: boşluklu ve imli okunuş, harfleri aynı ya da yakın bilinen ada düzeltilir",
+    "learn": [
+      "Dre'Quan: What up, Jay?",
+      "Jason: Yeah.",
+      "Lucia: Hey.",
+      "Randy: Hey-hey-hey!"
+    ],
+    "steps": [
+      {
+        "line": "Dre Quan: You play at VYB,",
+        "expect": "Dre'Quan: You play at VYB,"
+      },
+      {
+        "line": "IDI VQ)uan: 'Ey, bruh...",
+        "expect": "Dre'Quan: 'Ey, bruh..."
+      },
+      {
+        "line": "Jac Oil: She felt some, like...",
+        "expect": "Jac Oil: She felt some, like..."
+      },
+      {
+        "line": "Crowex Dealer: In Russian: Drive! This guy's crazy.",
+        "expect": "Crowex Dealer: In Russian: Drive! This guy's crazy."
+      }
+    ]
+  },
+  {
+    "name": "çok parçalı cümle başı etiket sayılıp atılmaz",
+    "learn": [
+      "Francisco: Hey."
+    ],
+    "steps": [
+      {
+        "line": "you know what: It's fine.",
+        "expect": "you know what: It's fine."
+      },
+      {
+        "line": "Wait, listen: Go now.",
+        "expect": "Wait, listen: Go now."
+      }
+    ]
+  },
+  {
+    "name": "1835 RDR2: iki noktasız ad iki ayrı cümleden sonra konuşan etiketi olur (küçük harfli devam da), hitap dokunulmaz",
+    "learn": [],
+    "steps": [
+      {
+        "line": "Arthur Find a new spot to camp. We're packing up and moving on.",
+        "expect": "Arthur Find a new spot to camp. We're packing up and moving on."
+      },
+      {
+        "line": "Arthur We have to. And fast. We'd already pushed our luck too far",
+        "expect": "Arthur: We have to. And fast. We'd already pushed our luck too far"
+      },
+      {
+        "line": "Charles Again?",
+        "expect": "Charles Again?"
+      },
+      {
+        "line": "Arthur They must know where we are by now.",
+        "expect": "Arthur: They must know where we are by now."
+      },
+      {
+        "line": "Arthur make sure it's clear and a good place to lie low for a while.",
+        "expect": "Arthur: make sure it's clear and a good place to lie low for a while."
+      },
+      {
+        "line": "Arthur Dutch wants us to give it a look,",
+        "expect": "Arthur: Dutch wants us to give it a look,"
+      },
+      {
+        "line": "Arthur, cover us!",
+        "expect": "Arthur, cover us!"
+      },
+      {
+        "line": "Arthur. Get behind the wagon.",
+        "expect": "Arthur. Get behind the wagon."
+      },
+      {
+        "line": "Charles Ah, that didn't sound good.",
+        "expect": "Charles: Ah, that didn't sound good."
+      },
+      {
+        "line": "Arthur Take Charles with ya.",
+        "expect": "Arthur: Take Charles with ya."
+      }
+    ]
+  },
+  {
+    "name": "1835: iki noktayla öğrenilmiş ad iki noktasız okununca etiket olur",
+    "learn": [
+      "Lucia: Hey.",
+      "Lucia: Let's go."
+    ],
+    "steps": [
+      {
+        "line": "Lucia We need to move.",
+        "expect": "Lucia: We need to move."
+      },
+      {
+        "line": "Lucia and Jason are wanted.",
+        "expect": "Lucia and Jason are wanted."
+      }
+    ]
+  },
+  {
+    "name": "1835: görev yazısı, sık sözcük ve aynı sözcükle süren ad etiket değil",
+    "learn": [],
+    "steps": [
+      {
+        "line": "Meet Dutch in the saloon",
+        "expect": "Meet Dutch in the saloon"
+      },
+      {
+        "line": "Meet Hosea at the camp.",
+        "expect": "Meet Hosea at the camp."
+      },
+      {
+        "line": "Meet Dutch in the saloon",
+        "expect": "Meet Dutch in the saloon"
+      },
+      {
+        "line": "Lucia Caminos was here.",
+        "expect": "Lucia Caminos was here."
+      },
+      {
+        "line": "Lucia Caminos is wanted.",
+        "expect": "Lucia Caminos is wanted."
+      },
+      {
+        "line": "Lucia Caminos is wanted.",
+        "expect": "Lucia Caminos is wanted."
+      },
+      {
+        "line": "Well I think so.",
+        "expect": "Well I think so."
+      },
+      {
+        "line": "Well We can try.",
+        "expect": "Well We can try."
+      },
+      {
+        "line": "Well I think so.",
+        "expect": "Well I think so."
+      },
+      {
+        "line": "John Marston said so.",
+        "expect": "John Marston said so."
+      }
+    ]
+  },
+  {
+    "name": "1835: iki sözcüklü ad öğrenilene dek ardından iki büyük harfli ad sözcüğü gelen satır dokunulmaz",
+    "learn": [],
+    "steps": [
+      {
+        "line": "Sheriff Quiet back there.",
+        "expect": "Sheriff Quiet back there."
+      },
+      {
+        "line": "Sheriff Fine.",
+        "expect": "Sheriff: Fine."
+      },
+      {
+        "line": "Sheriff Gray How are you doing, sir?",
+        "expect": "Sheriff Gray How are you doing, sir?"
+      },
+      {
+        "line": "Sheriff Gray And make your friend behave.",
+        "expect": "Sheriff Gray: And make your friend behave."
+      },
+      {
+        "line": "Sheriff Gray life can be tough.",
+        "expect": "Sheriff Gray: life can be tough."
+      },
+      {
+        "line": "Sheriff We like it well enough.",
+        "expect": "Sheriff: We like it well enough."
+      }
+    ]
+  },
+  {
+    "name": "1837 benzetimi GTA 6: zamir ve ünlem ('They', 'Nah') iki noktasız ad öğrenilmez",
+    "learn": [
+      "Nah: Get out!",
+      "Nah: Come on, man."
+    ],
+    "steps": [
+      {
+        "line": "They tried to fuckin' kill me.",
+        "expect": "They tried to fuckin' kill me."
+      },
+      {
+        "line": "They like us! Do whatever you can!",
+        "expect": "They like us! Do whatever you can!"
+      },
+      {
+        "line": "They have security footage, but you can't see our faces.",
+        "expect": "They have security footage, but you can't see our faces."
+      },
+      {
+        "line": "They push in here, you push 'em right out.",
+        "expect": "They push in here, you push 'em right out."
+      },
+      {
+        "line": "Nah Get out!",
+        "expect": "Nah Get out!"
+      },
+      {
+        "line": "Nah We good.",
+        "expect": "Nah We good."
+      }
+    ]
+  },
+  {
+    "name": "1837 benzetimi GTA 6: sonuna harf yapışmış ünlem ('Ohr', 'Ohl', 'Yeahr') ve tireyle biten okunuş ad değil",
+    "learn": [],
+    "steps": [
+      {
+        "line": "Ohr Mattia.",
+        "expect": "Ohr Mattia."
+      },
+      {
+        "line": "Ohr Fuck... the lights...",
+        "expect": "Ohr Fuck... the lights..."
+      },
+      {
+        "line": "Ohr Guys, you know what? Let's do one over there.",
+        "expect": "Ohr Guys, you know what? Let's do one over there."
+      },
+      {
+        "line": "Ohr shit! More of 'em by the dock!",
+        "expect": "Ohr shit! More of 'em by the dock!"
+      },
+      {
+        "line": "Ohl That's what you think this is, huh?",
+        "expect": "Ohl That's what you think this is, huh?"
+      },
+      {
+        "line": "Ohl Wait... oh, there's a laptop back there.",
+        "expect": "Ohl Wait... oh, there's a laptop back there."
+      },
+      {
+        "line": "Yeahr It was always up when he was home.",
+        "expect": "Yeahr It was always up when he was home."
+      },
+      {
+        "line": "Yeahr Nice.",
+        "expect": "Yeahr Nice."
+      },
+      {
+        "line": "Lucia- Why?",
+        "expect": "Lucia- Why?"
+      },
+      {
+        "line": "Lucia- Come on, let's go.",
+        "expect": "Lucia- Come on, let's go."
+      }
+    ]
+  },
+  {
+    "name": "1837 benzetimi: aynı sözcüğün OCR varyantları ayrı ilk sözcük sayılmaz ('Parade Master', 'Ocean Beach')",
+    "learn": [],
+    "steps": [
+      {
+        "line": "Parade Master.",
+        "expect": "Parade Master."
+      },
+      {
+        "line": "Parade Mastek!",
+        "expect": "Parade Mastek!"
+      },
+      {
+        "line": "Parade Mast!",
+        "expect": "Parade Mast!"
+      },
+      {
+        "line": "Parade Mastct!",
+        "expect": "Parade Mastct!"
+      },
+      {
+        "line": "Ocean Beach.",
+        "expect": "Ocean Beach."
+      },
+      {
+        "line": "Ocean Leach.",
+        "expect": "Ocean Leach."
+      },
+      {
+        "line": "Ocean Leacher.",
+        "expect": "Ocean Leacher."
+      }
+    ]
+  },
+  {
+    "name": "1837 benzetimi Lies of P: iki noktayla tek cümlede okunan reklam satırı ad öğretmez",
+    "learn": [
+      "Experience: Toyota in Japan!",
+      "Experience: Toyota in Japan!",
+      "Experience: Toyota in Japan!"
+    ],
+    "steps": [
+      {
+        "line": "Experience Toyota in Japan!",
+        "expect": "Experience Toyota in Japan!"
+      }
+    ]
+  },
+  {
+    "name": "1837 benzetimi: gerçek adlar öğrenilmeye devam eder (RDR2 Dutch, Hosea, Sadie, John; GTA 6 Jason, Cal, Boobie)",
+    "learn": [
+      "Jason: Hey.",
+      "Jason: Let's go.",
+      "Boobie: What's up?",
+      "Boobie: Ay, come on."
+    ],
+    "steps": [
+      {
+        "line": "Dutch We need money.",
+        "expect": "Dutch We need money."
+      },
+      {
+        "line": "Dutch Arthur, you're back!",
+        "expect": "Dutch: Arthur, you're back!"
+      },
+      {
+        "line": "Hosea Well, well.",
+        "expect": "Hosea Well, well."
+      },
+      {
+        "line": "Hosea I'm getting too old for this.",
+        "expect": "Hosea: I'm getting too old for this."
+      },
+      {
+        "line": "Sadie Come on!",
+        "expect": "Sadie Come on!"
+      },
+      {
+        "line": "Sadie They're here!",
+        "expect": "Sadie: They're here!"
+      },
+      {
+        "line": "John Yeah, alright.",
+        "expect": "John Yeah, alright."
+      },
+      {
+        "line": "John Hey, Arthur.",
+        "expect": "John: Hey, Arthur."
+      },
+      {
+        "line": "Jason We gotta move.",
+        "expect": "Jason: We gotta move."
+      },
+      {
+        "line": "Boobie Listen, man.",
+        "expect": "Boobie: Listen, man."
+      },
+      {
+        "line": "Cal You guys are crazy.",
+        "expect": "Cal You guys are crazy."
+      },
+      {
+        "line": "Cal Okay, fine.",
+        "expect": "Cal: Okay, fine."
+      }
+    ]
+  },
+  {
+    "name": "1735 g1110: bilinen adın harf karışmalı okunuşu iki ayrı cümlede gelse de ada düzeltilir (Viruny, Villiny = Vinny)",
+    "learn": [
+      "Vinny: Boom, baby!",
+      "Vinny: Okay...",
+      "Kevin: Nice.",
+      "Kevin: GPS is set."
+    ],
+    "steps": [
+      {
+        "line": "Viruny: Kill the engine.",
+        "expect": "Vinny: Kill the engine."
+      },
+      {
+        "line": "Viruny: Through here.",
+        "expect": "Vinny: Through here."
+      },
+      {
+        "line": "Villiny: One, two, three.",
+        "expect": "Vinny: One, two, three."
+      },
+      {
+        "line": "Karirn: Yeah.",
+        "expect": "Karirn: Yeah."
+      }
+    ]
+  },
+  {
+    "name": "1735 g1110: harf karışması ayrı gerçek adı bozmaz (Karim / Karina, Andy / Randy; ilk cümle eski kuralla en yakın ada gider, ikinci cümlede ad kalır)",
+    "learn": [
+      "Karim: Hey.",
+      "Karim: Go.",
+      "Andy: Yo.",
+      "Andy: Okay."
+    ],
+    "steps": [
+      {
+        "line": "Karina: What's up?",
+        "expect": "Karim: What's up?"
+      },
+      {
+        "line": "Karina: Let's go.",
+        "expect": "Karina: Let's go."
+      },
+      {
+        "line": "Randy: Come on.",
+        "expect": "Andy: Come on."
+      },
+      {
+        "line": "Randy: Where to?",
+        "expect": "Randy: Where to?"
+      },
+      {
+        "line": "Karirn: Right here.",
+        "expect": "Karim: Right here."
+      },
+      {
+        "line": "Karirn: Let's move.",
+        "expect": "Karim: Let's move."
+      }
+    ]
+  },
+  {
+    "name": "1735 g1110: iki noktası noktalı virgül okunan bilinen ad etikete döner",
+    "learn": [
+      "Vinny: Boom, baby!",
+      "Vinny: Okay..."
+    ],
+    "steps": [
+      {
+        "line": "'Vinny; This is us.",
+        "expect": "Vinny: This is us."
+      },
+      {
+        "line": "Jason; This is us.",
+        "expect": "Jason; This is us."
+      },
+      {
+        "line": "Vinny; this is us.",
+        "expect": "Vinny; this is us."
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Android Studio gerekmeden GitHub Actions üzerinde telefon APK'sı üretir.
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'couchsubs-android/**'
+      - 'core/**'
+      - 'design/**'
+      - 'tv-webos/**'
+      - 'tv-tizen/**'
+      - 'third-party/patches/**'
+      - 'scripts/patch-chiaki.sh'
+      - '.github/workflows/build-apk.yml'
+
+permissions:
+  contents: read
+
+env:
+  GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx4g\ -Dfile.encoding=UTF-8
+
+jobs:
+  build:
+    name: Build debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Fetch Chiaki source and its required submodules
+        run: |
+          git submodule update --init --depth 1 third-party/chiaki-ng
+          git -C third-party/chiaki-ng submodule update --init --depth 1 \
+            third-party/nanopb third-party/jerasure third-party/gf-complete third-party/curl
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.11.1
+
+      - name: Install protobuf compiler and Python build dependencies
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y protobuf-compiler
+          python3 -m venv "$RUNNER_TEMP/couchsubs-venv"
+          "$RUNNER_TEMP/couchsubs-venv/bin/pip" install --upgrade pip
+          "$RUNNER_TEMP/couchsubs-venv/bin/pip" install protobuf grpcio-tools
+          echo "COUCHSUBS_PYTHON=$RUNNER_TEMP/couchsubs-venv/bin/python3" >> "$GITHUB_ENV"
+
+      - name: Install Android NDK and CMake
+        shell: bash
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "ndk;27.0.12077973" "cmake;3.22.1" > /dev/null
+
+      - name: Build APK
+        working-directory: couchsubs-android
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          gradle assembleDebug \
+            -Pcouchsubs.patchChiaki=true \
+            -Pcouchsubs.requireTvPackages=false \
+            --no-daemon --max-workers=4
+          mkdir -p ../dist
+          cp app/build/outputs/apk/debug/*.apk ../dist/ST-Subs-debug.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: ST-Subs-Android-APK
+          path: dist/ST-Subs-debug.apk
+          if-no-files-found: error
+          retention-days: 14
